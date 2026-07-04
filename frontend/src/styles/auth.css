@@ -1,0 +1,78 @@
+@import "./tokens.css";
+
+.auth-page {
+  min-height: calc(100vh - 72px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 20px;
+  background: radial-gradient(500px 300px at 50% 0%, rgba(245,183,0,0.08), transparent);
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+}
+.auth-card-wide { max-width: 620px; }
+
+.auth-title { font-size: 1.6rem; margin-bottom: 6px; }
+.auth-sub { margin-bottom: 24px; font-size: 0.9rem; }
+
+.auth-toggle {
+  display: flex;
+  background: var(--surface-raised);
+  border-radius: 100px;
+  padding: 4px;
+  margin-bottom: 26px;
+}
+.auth-toggle a {
+  flex: 1;
+  padding: 8px 0;
+  border-radius: 100px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-mid);
+}
+.auth-toggle a.active { background: var(--yellow); color: #1A1300; }
+
+.auth-error {
+  background: rgba(255,93,115,0.1);
+  border: 1px solid rgba(255,93,115,0.3);
+  color: var(--danger);
+  font-size: 0.85rem;
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+  margin-bottom: 18px;
+  text-align: left;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  text-align: left;
+}
+.auth-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.auth-submit-full { grid-column: 1 / -1; }
+
+.auth-form label {
+  font-size: 0.8rem;
+  color: var(--text-mid);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.auth-submit { margin-top: 6px; width: 100%; }
+
+.auth-footer { margin-top: 22px; font-size: 0.85rem; color: var(--text-low); }
+.auth-footer a { color: var(--yellow); font-weight: 600; }
+
+@media (max-width: 560px) {
+  .auth-form-grid { grid-template-columns: 1fr; }
+}
